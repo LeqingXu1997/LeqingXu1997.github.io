@@ -409,6 +409,12 @@ body {
     margin-bottom: var(--spacing-xs);
 }
 
+.pub-zone {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-bottom: var(--spacing-xs);
+}
+
 .pub-abstract {
     margin: var(--spacing-sm) 0;
     line-height: 1.7;
